@@ -57,7 +57,7 @@ def reset(led):
 
 def main():
     parser = argparse.ArgumentParser(description="Control the onboard LED.")
-    parser.add_argument("action", nargs="?", default="toggle",
+    parser.add_argument("action", nargs="?", default="status",
                         choices=["toggle", "on", "off", "reset", "status"])
     action = parser.parse_args().action
     led = find_led()
